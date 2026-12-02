@@ -1,0 +1,6 @@
+{
+  "name": "Noor",
+  "description": "A serene, distraction-free Islamic companion for Prayer Times, Qibla compass, Quran reading with audio, Adhkar & Tasbih, and Ramadan worship tracking in Arabic, English, and French.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

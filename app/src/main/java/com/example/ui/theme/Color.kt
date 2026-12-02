@@ -1,0 +1,40 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light Mode Palette - Warm Ivory, Deep Emerald & Subtle Gold
+val IvoryBackground = Color(0xFFFAF8F5)
+val IvorySurface = Color(0xFFFFFFFF)
+val IvorySurfaceLow = Color(0xFFF3EFE7)
+val IvorySurfaceHigh = Color(0xFFEAE4D7)
+val DeepEmerald = Color(0xFF0F5132)
+val EmeraldContainerLight = Color(0xFFD5EAE0)
+val OnEmeraldContainerLight = Color(0xFF072B1A)
+val WarmGold = Color(0xFFC59B27)
+val GoldContainerLight = Color(0xFFF7ECCB)
+val OnGoldContainerLight = Color(0xFF3E2E04)
+val SageTeal = Color(0xFF1F6E58)
+val SageContainerLight = Color(0xFFD2ECE4)
+val InkDark = Color(0xFF16211C)
+val InkMuted = Color(0xFF53625B)
+val OutlineLight = Color(0xFFDCD5C6)
+val ErrorLight = Color(0xFFB3261E)
+
+// Dark Mode Palette - Deep Midnight Slate, Soft Mint & Muted Gold
+val MidnightSlate = Color(0xFF0B1310)
+val MidnightSurface = Color(0xFF121E19)
+val MidnightSurfaceLow = Color(0xFF17251F)
+val MidnightSurfaceHigh = Color(0xFF20332B)
+val SoftMint = Color(0xFF5CE0A0)
+val OnSoftMint = Color(0xFF072B1A)
+val EmeraldContainerDark = Color(0xFF144831)
+val OnEmeraldContainerDark = Color(0xFFC8F7DF)
+val MutedGold = Color(0xFFD9B44A)
+val OnMutedGold = Color(0xFF2B2004)
+val GoldContainerDark = Color(0xFF47370D)
+val OnGoldContainerDark = Color(0xFFF7E8BA)
+val SoftTealDark = Color(0xFF7AD4BA)
+val InkLight = Color(0xFFEDF3EF)
+val InkLightMuted = Color(0xFF9BB0A5)
+val OutlineDark = Color(0xFF2B4137)
+val ErrorDark = Color(0xFFF2B8B5)
